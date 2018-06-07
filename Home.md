@@ -8,11 +8,11 @@ The CiE, "Courses in English" is a mobile application for Android devices where 
 
 The main problems of this process for the students are list below:
 
-1. Unavailable for portable devices
-2. Time consuming and complicated process
-3. Information and enrollment in different places
-4. Non searchable list of courses
-5. Missing notifications for distinct problems
+* Unavailable for portable devices
+* Time consuming and complicated process
+* Information and enrollment in different places
+* Non searchable list of courses
+* Missing notifications for distinct problems
 
 ### **Our Concept**
 
@@ -21,4 +21,10 @@ The main problems of this process for the students are list below:
 
 ### Our Solution
 
+The CiE application for Android will allow students to have a simple and quick enrollment process. 
+The app will provide an easy way to enroll for the courses, and a possibility to favorite them in case the students don't want to sign up for it right away. It will also display all the information about the courses on the same page where the students sign up for them. It will notify the users if any conflicts between the courses they chose come up. Among other amazing features.
+
+### Progress
+
+* 
 
