@@ -19,6 +19,8 @@ Display all the available pages and navigate to them.
 * Include the names of the pages below the icon
 * Remove the watermarks from the icons
 
-### Screenshot
+### Screenshot of Current Version
+
+
 
 ![GridView](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint2/GridView.png?raw=true)
