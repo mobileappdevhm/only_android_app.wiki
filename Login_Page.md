@@ -10,11 +10,13 @@ Page that receives inputs from the users, the username and password, checks if t
 
 Receives input from the user and compares it with the database.
 
-### To Dos:
+### To Dos (after Sprint 1):
 
 Connect with the Database.
 
-### Screenshot
+### Screenshot of Current Version
+
+
 
 ![LoginPage](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint2/LoginPage.png?raw=true)
 
