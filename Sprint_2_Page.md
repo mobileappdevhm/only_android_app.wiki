@@ -14,7 +14,7 @@ For the second sprint our team focused more on the Documentation, fixing of bugs
 
 ![List](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint2/CourseList.png?raw=true)
 
-### **Courses Info
+### Courses Info
 
 ![Info](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint2/CourseInfo.png?raw=true)
 
