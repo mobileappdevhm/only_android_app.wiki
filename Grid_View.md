@@ -13,10 +13,11 @@ Display all the available pages and navigate to them.
 * Contacts
 * Locations
 
-### To Dos:
+### To Dos (after Sprint 1):
 
 * Fix the problem with the not centered layout 
 * Include the names of the pages below the icon
+* Remove the watermarks from the icons
 
 ### Screenshot
 
