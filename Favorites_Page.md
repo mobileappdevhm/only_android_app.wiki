@@ -12,3 +12,5 @@ The favorite tab is showing all courses which are marked as favorite in the cour
 * User can submit his choices
 
 ### Screenshot of current version
+
+![Favorites](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint2/Favorites.png?raw=true)
