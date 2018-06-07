@@ -13,3 +13,10 @@ The main problems of this process for the students are list below:
 3. Information and enrollment in different places
 4. Non searchable list of courses
 5. Missing notifications for distinct problems
+
+### **Our Concept**
+
+[Concept](https://github.com/mobileappdevhm/CiEApp/wiki)
+
+
+
