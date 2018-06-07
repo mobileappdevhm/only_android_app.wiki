@@ -17,3 +17,7 @@ Display all the available pages and navigate to them.
 
 * Fix the problem with the not centered layout 
 * Include the names of the pages below the icon
+
+### Screenshot
+
+![GridView](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint2/GridView.png?raw=true)
