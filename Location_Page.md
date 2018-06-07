@@ -13,3 +13,7 @@ This tab shows the locations for Lothstrasse, Karlstrasse and Pasing. The locati
 * Connection with Google maps
 
 ### Screenshots of current version
+
+![locations](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint2/Locations.png?raw=true)
+
+![Zoomed](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint2/ZoomedLocations.png?raw=true)
