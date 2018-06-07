@@ -16,5 +16,5 @@ Connect with the Database.
 
 ### Screenshot
 
-![\\nas.ads.mwn.de\hm-velez\Benutzer\Desktop](\\nas.ads.mwn.de\hm-velez\Benutzer\Desktop)
+![LoginPage](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint2/LoginPage.png?raw=true)
 
