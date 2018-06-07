@@ -1,9 +1,11 @@
 # **Welcome to the only_android_app wiki!**
 
-**Our Goals**
+### **Our Goals**
+
 The CiE, "Courses in English" is a mobile application for Android devices where MUAS exchange students can apply for their courses, as well as take a detailed look at their informations. In order to make this process simpler, the app must be easy to use and efficient.
 
-**The Problems**
+### **The Problems**
+
 The main problems of this process for the students are list below:
 
 1. Unavailable for portable devices
