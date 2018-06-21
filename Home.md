@@ -38,4 +38,4 @@ This will be our icon for the android application
 
 ### Google Firebase Analytics
 
-* ![Firebase Analytics](https://github.com/mobileappdevhm/only_android_app/wiki/Firebase-Analytics)
+* [Firebase Analytics](https://github.com/mobileappdevhm/only_android_app/wiki/Firebase-Analytics)
