@@ -4,7 +4,7 @@ For the third sprint our Team was focused on fixing bugs, adding the pages navig
 
 ### Login
 
-![Login](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Login_Sprint3.png)
+![Login](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Login.png)
 
 ### Grid View
 
@@ -12,7 +12,7 @@ For the third sprint our Team was focused on fixing bugs, adding the pages navig
 
 ### Department
 
-![Departments](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Department_Sprint3.png)
+![Departments](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Departments.png)
 
 ### Courses from nine
 
@@ -24,7 +24,7 @@ For the third sprint our Team was focused on fixing bugs, adding the pages navig
 
 ### Schedule
 
-![Schedule](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Schedule_Sprint3.png)
+![Schedule](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Schedule.png)
 
 ### Navigation Drawer
 
@@ -32,4 +32,4 @@ For the third sprint our Team was focused on fixing bugs, adding the pages navig
 
 ### Locations
 
-![Locations](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Map_Sprint3.png)
+![Locations](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Maps.png)
