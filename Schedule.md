@@ -10,5 +10,8 @@ Displays Monday - Friday
 ### To Dos (after Sprint 3)
 
 * Get the API which has date and time
+* Design
 
 ### Screenshot of Current Version
+
+![Schedule](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Schedule_Sprint3.png)
