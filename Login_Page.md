@@ -17,11 +17,11 @@ Page that receives inputs from the users, the username and password, checks if t
 `implementation 'com.google.code.gson:gson:2.7'`
 `implementation 'com.android.support:design:27.1.1'`
 
-### Functionality:
+### Functionalities:
 
 Receives input from the user and compares it with the database.
 
-### To Dos (after Sprint 1):
+### To Do's (after Sprint 1):
 
 Connect with the Database.
 
@@ -29,5 +29,5 @@ Connect with the Database.
 
 
 
-![LoginPage](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint2/LoginPage.png?raw=true)
+![LoginPage](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Login_Sprint3.png)
 
