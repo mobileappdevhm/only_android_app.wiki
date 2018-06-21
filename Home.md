@@ -34,4 +34,4 @@ The app will provide an easy way to enroll for the courses, and a possibility to
 
 This will be our icon for the android application
 
-(https://github.com/mobileappdevhm/only_android_app/blob/master/app/src/main/ic_hm_icon-web.png)
+[Icon](https://github.com/mobileappdevhm/only_android_app/blob/master/app/src/main/ic_hm_icon-web.png)
