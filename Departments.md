@@ -9,3 +9,5 @@ This page will contain all the available departmens the university has. The user
 * Need the API's from the other departments
 
 ### Screenshot of Current Version
+
+![Departments](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Department_Sprint3.png)
