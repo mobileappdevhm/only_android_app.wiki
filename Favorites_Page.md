@@ -13,4 +13,4 @@ The favorite tab is showing all courses which are marked as favorite in the cour
 
 ### Screenshot of current version
 
-![Favorites](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint2/Favorites.png?raw=true)
+![Favorites](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Favorites_Sprint3.png)
