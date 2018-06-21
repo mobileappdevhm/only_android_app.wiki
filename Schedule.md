@@ -8,4 +8,4 @@ Displays Monday - Friday
 * Navigation bar monday - friday
 
 ### To Dos (after Sprint 3)
-* Get the API with the date and time
+* Get the API which has date and time
