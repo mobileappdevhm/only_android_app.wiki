@@ -29,3 +29,9 @@ The app will provide an easy way to enroll for the courses, and a possibility to
 * [Sprint 1](https://github.com/mobileappdevhm/only_android_app/wiki/Sprint_1_Page)
 * [Sprint 2](https://github.com/mobileappdevhm/only_android_app/wiki/Sprint_2_Page)
 * [Sprint 3](https://github.com/mobileappdevhm/only_android_app/wiki/Sprint_3_page)
+
+### Icon
+
+This will be our icon for the android application
+
+![Icon](https://github.com/mobileappdevhm/only_android_app/blob/master/app/src/main/ic_hm_icon-web.png)
