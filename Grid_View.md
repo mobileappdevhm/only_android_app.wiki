@@ -21,6 +21,4 @@ Display all the available pages and navigate to them.
 
 ### Screenshot of Current Version
 
-
-
-![GridView](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/GridView_Sprint3.png)
+<img src="https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/GridView_Sprint3.png" width="300">
