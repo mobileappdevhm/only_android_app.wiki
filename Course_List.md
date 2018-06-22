@@ -21,4 +21,4 @@ This page contains all the available courses, as well as the option to favorite 
 
 ### Screenshot of Current Version
 
-![List](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Courses_Sprint3.png)
+<img src="https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Courses_Sprint3.png" width="300">
