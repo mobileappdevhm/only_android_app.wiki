@@ -13,4 +13,4 @@ Displays all available pages
 
 ### Screenshot of Current Version
 
-![Navigation Drawer](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Navigation_Drawer_Sprint3.png)
+<img src="https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Navigation_Drawer_Sprint3.png" width="300">
