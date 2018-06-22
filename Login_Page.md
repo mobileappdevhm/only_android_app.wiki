@@ -27,7 +27,5 @@ Connect with the Database.
 
 ### Screenshot of Current Version
 
-
-
-![LoginPage](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Login.png)
+<img src="https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Login.png" width="300">
 
