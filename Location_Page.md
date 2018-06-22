@@ -14,4 +14,4 @@ This tab shows the locations for Lothstrasse, Karlstrasse and Pasing. The locati
 
 ### Screenshots of current version
 
-![locations](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Maps.png)
+<img src="https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Maps.png" width="300">
