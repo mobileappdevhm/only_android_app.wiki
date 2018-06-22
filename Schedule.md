@@ -14,4 +14,4 @@ Displays Monday - Friday
 
 ### Screenshot of Current Version
 
-![Schedule](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Schedule.png)
+<img src="https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Schedule.png" width="300">
