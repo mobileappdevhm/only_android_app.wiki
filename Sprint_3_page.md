@@ -4,32 +4,32 @@ For the third sprint our Team was focused on fixing bugs, adding the pages navig
 
 ### Login
 
-![Login](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Login.png)
+<img src="https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Login.png" width="300">
 
 ### Grid View
 
-![Grid View](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/GridView_Sprint3.png)
+<img src="https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/GridView_Sprint3.png" width="300">
 
 ### Department
 
-![Departments](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Departments.png)
+<img src="https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Departments.png" width="300">
 
 ### Courses from nine
 
-![Course List](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Courses_Sprint3.png)
+<img src="https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Courses_Sprint3.png" width="300">
 
 ### Favorites
 
-![Favorites](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Favorites_Sprint3.png)
+<img src="https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Favorites_Sprint3.png" width="300">
 
 ### Schedule
 
-![Schedule](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Schedule.png)
+<img src="https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Schedule.png" width="300">
 
 ### Navigation Drawer
 
-![Navigation Drawer](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Navigation_Drawer_Sprint3.png)
+<img src="https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Navigation_Drawer_Sprint3.png" width="300">
 
 ### Locations
 
-![Locations](https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Maps.png)
+<img src="https://github.com/mobileappdevhm/only_android_app/blob/master/Images/Sprint3/Maps.png" width="300">
